@@ -29,7 +29,7 @@ ALGORITHM="HS256"
 ACCESS_TOKEN_EXPIRE_MINUTES=60
 
 # DATABASE
-DATABASE_URL="postgresql://postgres:0728@localhost:5433/lms_db"
+DATABASE_URL="your_postgres_database_url"
 
 # RAZORPAY PAYMENT
 RAZORPAY_KEY_ID="your_razorpay_key_id"
